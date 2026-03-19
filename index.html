@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rumbiie’s Love Page</title>
+  <style>
+    /* Core Styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(135deg, #ffc0cb, #ff1493); /* pink to deep pink */
+      overflow-x: hidden;
+    }
+    h1 {
+      text-align: center;
+      margin: 40px 20px 20px;
+      font-size: 2.5rem;
+    }
+    p {
+      text-align: center;
+      font-size: 1.2rem;
+      margin: 10px 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 50px 20px;
+      background: rgba(255, 182, 193, 0.1); /* translucent pink overlay */
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    }
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    /* Photo Gallery */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 30px;
+    }
+    .gallery img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border: 4px solid #ff69b4;
+      border-radius: 8px;
+      transition: transform 0.5s, border-color 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      border-color: #ff1493;
+    }
+
+    /* Quotes Section */
+    .quotes {
+      background: rgba(255, 192, 203, 0.2);
+      padding: 20px;
+      margin: 30px 10px;
+      border-radius: 10px;
+    }
+    .quotes p.quote {
+      font-style: italic;
+      font-size: 1.4rem;
+      margin: 15px;
+    }
+    .quotes p.source {
+      font-size: 1rem;
+      text-align: right;
+      margin: 0 20px 15px;
+    }
+
+    /* Footer Verse */
+    footer {
+      text-align: center;
+      margin: 40px 20px 20px;
+      font-size: 1.1rem;
+      color: #ffe4e1;
+    }
+
+    /* Animated hearts (JavaScript will create these) */
+    .heart {
+      position: absolute;
+      font-size: 2rem;
+      color: #ff1493;
+      animation: floatUp 2s ease-out forwards;
+      pointer-events: none;
+    }
+    @keyframes floatUp {
+      0% { opacity: 1; transform: translateY(0) scale(1); }
+      100% { opacity: 0; transform: translateY(-100px) scale(1.5); }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Rumbiie, You’re My Babymama ❤️</h1>
+    <p>Every moment with you is a gift. This little site is built just for you!</p>
+  </section>
+
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Rumbiie laughing surrounded by pink hearts">
+    <img src="photo2.jpg" alt="Rumbiie smiling on a sunny day">
+    <img src="photo3.jpg" alt="Rumbiie with a dreamy look under pink lights">
+  </div>
+
+  <div class="quotes">
+    <p class="quote">“Let all that you do be done in love.”</p>
+    <p class="source">— 1 Corinthians 16:14</p>
+    <p class="quote">“I love you to the moon and back.”</p>
+    <p class="source">— Sam McBratney</p>
+    <p class="quote">“You are my sun, my moon, and all my stars.”</p>
+    <p class="source">— E. E. Cummings</p>
+  </div>
+
+  <footer>
+    “I am my beloved’s, and my beloved is mine.” – Song of Solomon 6:3
+  </footer>
+
+  <script>
+    // Add floating heart effect on click
+    document.addEventListener('click', function(e) {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = e.pageX + 'px';
+      heart.style.top = e.pageY + 'px';
+      heart.textContent = '💖';
+      document.body.appendChild(heart);
+      setTimeout(() => {
+        heart.remove();
+      }, 2000);
+    });
+  </script>
+</body>
